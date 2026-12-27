@@ -1,0 +1,6 @@
+{
+  "name": "PandaFox Alpha",
+  "description": "A minimal, lightweight Android web browser powered by Mozilla GeckoView. Old soul. Modern web.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

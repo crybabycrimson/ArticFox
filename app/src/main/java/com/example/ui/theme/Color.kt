@@ -1,0 +1,37 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Arctic Fox — Light appearance
+val ArcticLightBackground = Color(0xFFF4F7FA)
+val ArcticLightToolbar = Color(0xFFFFFFFF)
+val ArcticLightAddressBar = Color(0xFFEBF0F5)
+val ArcticLightBorder = Color(0xFFD5DFEA)
+val ArcticLightPrimaryText = Color(0xFF172432)
+val ArcticLightSecondaryText = Color(0xFF536578)
+val ArcticLightAccent = Color(0xFF2B6FA8)
+val ArcticLightOnAccent = Color(0xFFFFFFFF)
+val ArcticLightAccentContainer = Color(0xFFDCEBFA)
+val ArcticLightOnAccentContainer = Color(0xFF0E3456)
+val ArcticLightFrostedMenu = Color(0xFFF6F9FC)
+val ArcticLightSecure = Color(0xFF1E7E5A)
+val ArcticLightError = Color(0xFFB42318)
+val ArcticLightErrorContainer = Color(0xFFFEECEB)
+val ArcticLightOnErrorContainer = Color(0xFF601410)
+
+// Arctic Fox — Dark appearance (exact specified palette)
+val ArcticDarkBackground = Color(0xFF172432)
+val ArcticDarkToolbar = Color(0xFF202F3E)
+val ArcticDarkAddressBar = Color(0xFF293B4D)
+val ArcticDarkBorder = Color(0xFF35495C)
+val ArcticDarkPrimaryText = Color(0xFFE8F1FA)
+val ArcticDarkSecondaryText = Color(0xFFA8B9CA)
+val ArcticDarkAccent = Color(0xFF83B9E8)
+val ArcticDarkOnAccent = Color(0xFF0E2235)
+val ArcticDarkAccentContainer = Color(0xFF25415C)
+val ArcticDarkOnAccentContainer = Color(0xFFD4E8FB)
+val ArcticDarkFrostedMenu = Color(0xFF344C62)
+val ArcticDarkSecure = Color(0xFF5CC8A1)
+val ArcticDarkError = Color(0xFFF97066)
+val ArcticDarkErrorContainer = Color(0xFF472126)
+val ArcticDarkOnErrorContainer = Color(0xFFFECDCA)
